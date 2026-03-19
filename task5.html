@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            margin-top: 5px;
+            padding: 5px;
+        }
+
+        button {
+            display: block;
+            margin: 10px auto;
+            width: 100px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <label>Username:</label>
+        <input id="username" type="text">
+        <div id="usererror"></div>
+        <label>Password:</label>
+        <input id="password" type="password">
+        <div id="passworderror"></div>
+
+    </div>
+    <button id="btn" onclick="login()">Login</button>
+    <script src="task5.js"></script>
+
+
+</body>
+
+</html>

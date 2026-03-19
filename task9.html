@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button onclick="show()">Show Multiple of 5</button>
+    <div></div>
+    <script>
+        let div = document.querySelector("div");
+
+        function show() {
+            for (i = 5; i <= 50; i = i + 5) {
+                number = i;
+                if (i == 25) {
+                    continue;
+                }
+                div.textContent = i;
+
+            }
+
+        }
+
+    </script>
+</body>
+
+
+</html>
